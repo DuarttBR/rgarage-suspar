@@ -46,8 +46,10 @@ Bags on every wheel, an air tank and a compressor. Raising the car spends air, t
 
 ## Requirements
 
-- `ox_lib`
-- `oxmysql`
+- [`ox_lib`](https://github.com/overextended/ox_lib)
+- [`oxmysql`](https://github.com/overextended/oxmysql)
+- **OneSync** enabled on the server
+- **GTA game build 1604 or newer** (`sv_enforceGameBuild`)
 - Your framework, if any
 
 ## Frameworks

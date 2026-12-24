@@ -13,6 +13,14 @@ Works on **vRP / vRPeX / Creative (network & v5)**, **ESX** and **QBCore**.
 
 Start them **before** `rgarage_suspar` in `server.cfg`.
 
+The server also needs **OneSync** enabled and **GTA game build 1604 or newer**:
+
+```cfg
+set sv_enforceGameBuild 1604
+```
+
+A newer build than this one is fine: keep yours.
+
 ## 2. Database
 
 Run `rgarage_suspar.sql` once. The resource also creates the table by itself and,
