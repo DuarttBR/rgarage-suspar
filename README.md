@@ -58,6 +58,7 @@ Bags on every wheel, an air tank and a compressor. Raising the car spends air, t
 - VRPeX
 - QBCore
 - ESX
+- Standalone
 
 Step by step for every framework: **[INSTALL.md](INSTALL.md)**
 

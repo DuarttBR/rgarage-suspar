@@ -176,6 +176,15 @@ Config.OwnerCheck = { enabled = false }
 If the table is misconfigured the check **fails open** (install is allowed)
 instead of locking everyone out — so set it correctly to actually enforce ownership.
 
+`Config.AnyoneInside = true` (default): anyone **sitting in** a car with air ride, driver or
+passenger, can open `/suspar` and control it, owner or not. Made for servers where cars have no
+owner (spawned cars, race servers). Removing the kit stays with the owner / installer.
+Set it to `false` to keep the controls with the owner only.
+
+`Config.LastDriver = true` (default): the **last driver** of a car with air ride keeps its
+controls from outside too (`/suspar` on foot lists it, the remote works near it). Spawn a car,
+drive it, step out: it is yours to control. Another player driving it takes the controls over.
+
 ## 8. Notify / Progress — `config.lua`
 
 ```lua
